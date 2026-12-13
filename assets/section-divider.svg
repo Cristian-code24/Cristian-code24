@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-labelledby="title">
+  <title id="title">Separador decorativo cian, violeta, esmeralda y ámbar</title>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#22d3ee"/>
+      <stop offset="0.48" stop-color="#a78bfa"/>
+      <stop offset="0.76" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 14H1176" stroke="url(#line)" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="244" cy="14" r="4" fill="#22d3ee"/>
+  <circle cx="600" cy="14" r="4" fill="#a78bfa"/>
+  <circle cx="956" cy="14" r="4" fill="#34d399"/>
+</svg>
