@@ -19,6 +19,21 @@
 
 ![Separador de color](assets/section-divider.svg)
 
+## Proyecto principal · Asla Group Perú
+
+[![Vista previa de Asla Group Perú](assets/asla-group-preview.png)](https://aslagroupperu.com)
+
+<details>
+<summary>Detalles y sitio oficial</summary>
+
+Vista previa gráfica ilustrativa; no es una captura del sitio.
+
+**Sitio:** [aslagroupperu.com](https://aslagroupperu.com)
+
+</details>
+
+![Separador de color](assets/section-divider.svg)
+
 ## Sobre mí
 
 Me interesa conectar **estadística e informática** para crear herramientas
@@ -39,7 +54,7 @@ Python, interfaces Qt y tecnologías web.
 
 ![Separador de color](assets/section-divider.svg)
 
-## Proyecto destacado · Radio Voz
+## Proyecto técnico · Radio Voz
 
 [![Radio Voz — Cabina Mixxx, RMS/dBFS y Lab NN con PyTorch](assets/radiovoz-card.svg)](https://github.com/Cristian-code24/radiovoz)
 
@@ -88,19 +103,6 @@ incluye una suite de pruebas automatizadas con `unittest`.
 | [tarea-calculo3](https://github.com/Cristian-code24/tarea-calculo3) | Repositorio de cálculo |
 
 [![Expológica — Lógica booleana interactiva con Streamlit](assets/expologica-card.svg)](https://github.com/Cristian-code24/expologica)
-
-## Asla Group Perú
-
-<details>
-<summary>Vista previa de Asla Group Perú</summary>
-
-[![Tarjeta ilustrativa de Asla Group Perú](assets/asla-group-preview.png)](https://aslagroupperu.com)
-
-Vista previa gráfica ilustrativa; no es una captura del sitio.
-
-**Sitio:** [aslagroupperu.com](https://aslagroupperu.com)
-
-</details>
 
 ## Enlaces
 
