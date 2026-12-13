@@ -89,6 +89,19 @@ incluye una suite de pruebas automatizadas con `unittest`.
 
 [![Expológica — Lógica booleana interactiva con Streamlit](assets/expologica-card.svg)](https://github.com/Cristian-code24/expologica)
 
+## Asla Group Perú
+
+<details>
+<summary>Vista previa de Asla Group Perú</summary>
+
+[![Tarjeta ilustrativa de Asla Group Perú](assets/asla-group-preview.png)](https://aslagroupperu.com)
+
+Vista previa gráfica ilustrativa; no es una captura del sitio.
+
+**Sitio:** [aslagroupperu.com](https://aslagroupperu.com)
+
+</details>
+
 ## Enlaces
 
 - **Portafolio:** [cristian-portfolio-lilac.vercel.app](https://cristian-portfolio-lilac.vercel.app)
