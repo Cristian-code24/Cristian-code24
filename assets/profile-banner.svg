@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title description">
+  <title id="title">Cristian</title>
+  <desc id="description">Estadística e Informática · Audio · IA local · Web · Ciberseguridad</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#12172b"/>
+      <stop offset="1" stop-color="#17152d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#f97316" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="1192" height="252" rx="30" fill="url(#background)" stroke="url(#accent)" stroke-width="2"/>
+  <circle cx="1065" cy="63" r="95" fill="#22d3ee" fill-opacity="0.10"/>
+  <circle cx="1130" cy="218" r="106" fill="#a78bfa" fill-opacity="0.12"/>
+  <circle cx="944" cy="226" r="62" fill="#34d399" fill-opacity="0.10"/>
+  <path d="M830 4h330a30 30 0 0 1 30 30v5L940 130z" fill="url(#amber)" fill-opacity="0.18"/>
+  <path d="M58 186h205" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <text x="58" y="111" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="3">CRISTIAN</text>
+  <text x="60" y="155" fill="#dbe4f0" font-family="Arial, Helvetica, sans-serif" font-size="22">Estadística e Informática · Audio · IA local · Web · Ciberseguridad</text>
+  <text x="60" y="221" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="4">PYTHON  /  LINUX  /  SOFTWARE LOCAL</text>
+</svg>
